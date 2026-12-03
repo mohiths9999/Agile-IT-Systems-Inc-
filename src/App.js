@@ -40,7 +40,7 @@ const showBrowserNotification = (title, body, url = "/") => {
 };
 
 // ─── API ──────────────────────────────────────────────────────────────────────
-const API_BASE = "https://86y86kc1e1.execute-api.us-east-1.amazonaws.com/prod";
+const API_BASE = "https://t1j7gkuorb.execute-api.us-east-1.amazonaws.com/prod";
 
 const api = {
   get: async (path) => {
